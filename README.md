@@ -4,4 +4,17 @@
 A SQL database for a fictional library.
 
 ## ERD
-![A color-coded ERD](/images/linkedTablesCrop.png)
+![A color-coded ERD](/images/ERD.png)
+
+## Tables 
+- `Authors`
+  - `Authors` of `Media`
+- `Publishers`
+  - `Publishers` of `Media`
+- `Media`
+- `Patrons`
+- `Checkouts`
+  - Data on which `Patron` borrowed which `Media` item
+- `Librarians`
+- `Shelving`
+  - Data on which librarian shelved which media item
