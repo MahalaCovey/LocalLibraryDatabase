@@ -17,4 +17,4 @@ A SQL database for a fictional library.
   - Data on which `Patron` borrowed which `Media` item
 - `Librarians`
 - `Shelving`
-  - Data on which librarian shelved which media item
+  - Data on which `Librarian` shelved which `Media` item
