@@ -1,7 +1,7 @@
 # Local Library Database
 
 ## Description
-A SQL database for a fictional library.
+A SQL database for a fictionalized library.
 
 ## ERD
 ![A color-coded ERD](/images/ERD.png)
